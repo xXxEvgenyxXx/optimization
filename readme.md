@@ -22,6 +22,8 @@
 
 <a href="./ПР/ПР6/readme.md">ПР6 "Short polling"</a>
 
+<a href="./ПР/ПР7/readme.md">ПР6 "Long polling"</a>
+
 ## Домашние задания
 
 <a href="./конспекты/ДЗ/gosts19_34.md">ГОСТы 19 и 34</a>
