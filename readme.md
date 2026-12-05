@@ -22,7 +22,9 @@
 
 <a href="./ПР/ПР6/readme.md">ПР6 "Short polling"</a>
 
-<a href="./ПР/ПР7/readme.md">ПР6 "Long polling"</a>
+<a href="./ПР/ПР7/readme.md">ПР7 "Long polling"</a>
+
+<a href="./ПР/ПР8/readme.md">ПР8 "SSE"</a>
 
 ## Домашние задания
 
