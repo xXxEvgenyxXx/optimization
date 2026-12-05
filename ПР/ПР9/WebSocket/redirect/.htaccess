@@ -1,0 +1,5 @@
+RewriteEngine on 
+
+RewriteRule ^/firstpage/?$ 1.html
+
+RewriteRule ^/firstpage/?$ 2.html

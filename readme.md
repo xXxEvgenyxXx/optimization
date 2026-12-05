@@ -10,7 +10,7 @@
 
 <a href="./ЛР/ЛР3/readme.md">ЛР3 "Структура сайта и карта сайта"</a>
 
-<a href="./ЛР/ЛР5/readme.md">ЛР3 "nginx"</a>
+<a href="./ЛР/ЛР5/readme.md">ЛР5 "nginx"</a>
 
 ## Практические работы
 
@@ -27,6 +27,8 @@
 <a href="./ПР/ПР7/readme.md">ПР7 "Long polling"</a>
 
 <a href="./ПР/ПР8/readme.md">ПР8 "SSE"</a>
+
+<a href="./ПР/ПР8/readme.md">ПР9 "WebSocket"</a>
 
 ## Домашние задания
 
