@@ -28,7 +28,9 @@
 
 <a href="./ПР/ПР8/readme.md">ПР8 "SSE"</a>
 
-<a href="./ПР/ПР8/readme.md">ПР9 "WebSocket"</a>
+<a href="./ПР/ПР9/readme.md">ПР9 "WebSocket"</a>
+
+<a href="./ПР/ПР12/readme.md">ПР12 "Redirect"</a>
 
 ## Домашние задания
 
